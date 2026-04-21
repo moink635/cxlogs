@@ -1,0 +1,193 @@
+[2026-04-02T10:57:35Z] Found 1 successfully migrated repositories to validate
+[2026-04-02T10:57:35Z] Processing: OverseaWebApps -> OverseaWebApps
+[2026-04-02T10:57:35Z] Validating migration: OverseaWebApps
+[2026-04-02T10:57:36Z] Branch Count: ADO=93 | GitHub=93 | ✅ Matching
+[2026-04-02T10:58:11Z] Branch '1c465150-on-QE-ver25.65': ADO Commits=4437 | GitHub Commits=4437 | ✅ Matching
+[2026-04-02T10:58:11Z] Branch '1c465150-on-QE-ver25.65': ADO SHA=1043b2cb3713899b38784161e291b3632486c5f9 | GitHub SHA=1043b2cb3713899b38784161e291b3632486c5f9 | ✅ Matching
+[2026-04-02T10:58:26Z] Branch '20047-navigation-Vessel-Fleet': ADO Commits=1912 | GitHub Commits=1912 | ✅ Matching
+[2026-04-02T10:58:26Z] Branch '20047-navigation-Vessel-Fleet': ADO SHA=f1bf46187f646c2df302e1b19a8c47b8b247986f | GitHub SHA=f1bf46187f646c2df302e1b19a8c47b8b247986f | ✅ Matching
+[2026-04-02T10:58:50Z] Branch 'B43845': ADO Commits=3549 | GitHub Commits=3549 | ✅ Matching
+[2026-04-02T10:58:50Z] Branch 'B43845': ADO SHA=52a0f5f8b6552c16964bf54ea0b39f3e0bc27f78 | GitHub SHA=52a0f5f8b6552c16964bf54ea0b39f3e0bc27f78 | ✅ Matching
+[2026-04-02T10:59:14Z] Branch 'B44425_prod-on-ver24.32': ADO Commits=3554 | GitHub Commits=3554 | ✅ Matching
+[2026-04-02T10:59:14Z] Branch 'B44425_prod-on-ver24.32': ADO SHA=fa379f2585d9c3718271bc6723e7474d1ff2cdda | GitHub SHA=fa379f2585d9c3718271bc6723e7474d1ff2cdda | ✅ Matching
+[2026-04-02T10:59:43Z] Branch 'B63814': ADO Commits=4159 | GitHub Commits=4159 | ✅ Matching
+[2026-04-02T10:59:43Z] Branch 'B63814': ADO SHA=f95b701b594ca74a00499947cf11313e99d2b500 | GitHub SHA=f95b701b594ca74a00499947cf11313e99d2b500 | ✅ Matching
+[2026-04-02T11:00:07Z] Branch 'HPCherryPIck': ADO Commits=3556 | GitHub Commits=3556 | ✅ Matching
+[2026-04-02T11:00:07Z] Branch 'HPCherryPIck': ADO SHA=4c0e911a38912fbce779b80a578786870ec6c056 | GitHub SHA=4c0e911a38912fbce779b80a578786870ec6c056 | ✅ Matching
+[2026-04-02T11:00:38Z] Branch 'QE/ver26.06': ADO Commits=4617 | GitHub Commits=4617 | ✅ Matching
+[2026-04-02T11:00:38Z] Branch 'QE/ver26.06': ADO SHA=be01e5c87781267cb4d639592fc3af071b205165 | GitHub SHA=be01e5c87781267cb4d639592fc3af071b205165 | ✅ Matching
+[2026-04-02T11:01:01Z] Branch 'RC/ver24.30': ADO Commits=3474 | GitHub Commits=3474 | ✅ Matching
+[2026-04-02T11:01:01Z] Branch 'RC/ver24.30': ADO SHA=1e683ac22dada02bc0bcf2438b1a8347b98c916a | GitHub SHA=1e683ac22dada02bc0bcf2438b1a8347b98c916a | ✅ Matching
+[2026-04-02T11:01:24Z] Branch 'RC/ver24.32': ADO Commits=3558 | GitHub Commits=3558 | ✅ Matching
+[2026-04-02T11:01:24Z] Branch 'RC/ver24.32': ADO SHA=263b991ead79f268af0487fd591dc9bb480b8f72 | GitHub SHA=263b991ead79f268af0487fd591dc9bb480b8f72 | ✅ Matching
+[2026-04-02T11:01:48Z] Branch 'RC/ver24.33': ADO Commits=3573 | GitHub Commits=3573 | ✅ Matching
+[2026-04-02T11:01:48Z] Branch 'RC/ver24.33': ADO SHA=35e97d7ccb222006d2238412b8bd55f66e6f946d | GitHub SHA=35e97d7ccb222006d2238412b8bd55f66e6f946d | ✅ Matching
+[2026-04-02T11:02:13Z] Branch 'RC/ver24.34': ADO Commits=3606 | GitHub Commits=3606 | ✅ Matching
+[2026-04-02T11:02:13Z] Branch 'RC/ver24.34': ADO SHA=ba373c9418c3c605112c542c082633b956bb8592 | GitHub SHA=ba373c9418c3c605112c542c082633b956bb8592 | ✅ Matching
+[2026-04-02T11:02:38Z] Branch 'RC/ver24.35': ADO Commits=3637 | GitHub Commits=3637 | ✅ Matching
+[2026-04-02T11:02:38Z] Branch 'RC/ver24.35': ADO SHA=39976ebd66ffa0b9fb4cdc7d307fc628a2d5bc2e | GitHub SHA=39976ebd66ffa0b9fb4cdc7d307fc628a2d5bc2e | ✅ Matching
+[2026-04-02T11:03:01Z] Branch 'RC/ver24.36': ADO Commits=3664 | GitHub Commits=3664 | ✅ Matching
+[2026-04-02T11:03:01Z] Branch 'RC/ver24.36': ADO SHA=a766812e0bc5566d9f10b2e3d437b71d219d82e7 | GitHub SHA=a766812e0bc5566d9f10b2e3d437b71d219d82e7 | ✅ Matching
+[2026-04-02T11:03:27Z] Branch 'RC/ver24.37': ADO Commits=3688 | GitHub Commits=3688 | ✅ Matching
+[2026-04-02T11:03:27Z] Branch 'RC/ver24.37': ADO SHA=3d854558db40e17ce1654503d6931a67ac90cff3 | GitHub SHA=3d854558db40e17ce1654503d6931a67ac90cff3 | ✅ Matching
+[2026-04-02T11:03:52Z] Branch 'RC/ver24.38': ADO Commits=3709 | GitHub Commits=3709 | ✅ Matching
+[2026-04-02T11:03:52Z] Branch 'RC/ver24.38': ADO SHA=f653a4eb23f7d7061c4ec76a3a51e04f0f01c3a7 | GitHub SHA=f653a4eb23f7d7061c4ec76a3a51e04f0f01c3a7 | ✅ Matching
+[2026-04-02T11:04:19Z] Branch 'RC/ver24.39': ADO Commits=3796 | GitHub Commits=3796 | ✅ Matching
+[2026-04-02T11:04:19Z] Branch 'RC/ver24.39': ADO SHA=aa4406e6799376e41a3c934b3158ab2110648780 | GitHub SHA=aa4406e6799376e41a3c934b3158ab2110648780 | ✅ Matching
+[2026-04-02T11:04:45Z] Branch 'RC/ver24.40': ADO Commits=3824 | GitHub Commits=3824 | ✅ Matching
+[2026-04-02T11:04:45Z] Branch 'RC/ver24.40': ADO SHA=753ef69215193de27295134ffb993b5e242851b1 | GitHub SHA=753ef69215193de27295134ffb993b5e242851b1 | ✅ Matching
+[2026-04-02T11:05:13Z] Branch 'RC/ver24.41': ADO Commits=3854 | GitHub Commits=3854 | ✅ Matching
+[2026-04-02T11:05:13Z] Branch 'RC/ver24.41': ADO SHA=143f9617221591890650ef8e6d50a9d0827f0506 | GitHub SHA=143f9617221591890650ef8e6d50a9d0827f0506 | ✅ Matching
+[2026-04-02T11:05:43Z] Branch 'RC/ver25.00': ADO Commits=4490 | GitHub Commits=4490 | ✅ Matching
+[2026-04-02T11:05:43Z] Branch 'RC/ver25.00': ADO SHA=2bb5242d906989cf245df3c758889f533ceef117 | GitHub SHA=2bb5242d906989cf245df3c758889f533ceef117 | ✅ Matching
+[2026-04-02T11:06:10Z] Branch 'RC/ver25.42': ADO Commits=3904 | GitHub Commits=3904 | ✅ Matching
+[2026-04-02T11:06:10Z] Branch 'RC/ver25.42': ADO SHA=46c1ae90392b2d40510e502616e8fe2de616ab91 | GitHub SHA=46c1ae90392b2d40510e502616e8fe2de616ab91 | ✅ Matching
+[2026-04-02T11:06:36Z] Branch 'RC/ver25.43': ADO Commits=3922 | GitHub Commits=3922 | ✅ Matching
+[2026-04-02T11:06:36Z] Branch 'RC/ver25.43': ADO SHA=9415c6743ccd14ad8615c13b1d05f44f61c090e7 | GitHub SHA=9415c6743ccd14ad8615c13b1d05f44f61c090e7 | ✅ Matching
+[2026-04-02T11:07:03Z] Branch 'RC/ver25.44': ADO Commits=3969 | GitHub Commits=3969 | ✅ Matching
+[2026-04-02T11:07:03Z] Branch 'RC/ver25.44': ADO SHA=0682176ebb3d48f60ae994c25fcd75b4f3eb81b0 | GitHub SHA=0682176ebb3d48f60ae994c25fcd75b4f3eb81b0 | ✅ Matching
+[2026-04-02T11:07:30Z] Branch 'RC/ver25.45': ADO Commits=4042 | GitHub Commits=4042 | ✅ Matching
+[2026-04-02T11:07:30Z] Branch 'RC/ver25.45': ADO SHA=3102fc492a757db4b418697e26cd71c05f432fc1 | GitHub SHA=3102fc492a757db4b418697e26cd71c05f432fc1 | ✅ Matching
+[2026-04-02T11:07:58Z] Branch 'RC/ver25.46': ADO Commits=4048 | GitHub Commits=4048 | ✅ Matching
+[2026-04-02T11:07:58Z] Branch 'RC/ver25.46': ADO SHA=346fe7647abfe46b40dbadcdc51bc7dc122b3db3 | GitHub SHA=346fe7647abfe46b40dbadcdc51bc7dc122b3db3 | ✅ Matching
+[2026-04-02T11:08:18Z] Branch 'RC/ver25.47': ADO Commits=4069 | GitHub Commits=2100 | ❌ Not Matching
+[2026-04-02T11:08:18Z] Branch 'RC/ver25.47': ADO SHA=a281d239598c4b02f7576dfeb64279dfa25e181c | GitHub SHA=a281d239598c4b02f7576dfeb64279dfa25e181c | ✅ Matching
+[2026-04-02T11:08:37Z] Branch 'RC/ver25.48': ADO Commits=4083 | GitHub Commits=1900 | ❌ Not Matching
+[2026-04-02T11:08:37Z] Branch 'RC/ver25.48': ADO SHA=e975f4c56301f6810e116f851818e16ee87de4ee | GitHub SHA=e975f4c56301f6810e116f851818e16ee87de4ee | ✅ Matching
+[2026-04-02T11:08:47Z] Branch 'RC/ver25.49': ADO Commits=4092 | GitHub Commits=400 | ❌ Not Matching
+[2026-04-02T11:08:47Z] Branch 'RC/ver25.49': ADO SHA=d967fefe80ed8db2e99dae17d303523dc94b7aef | GitHub SHA=d967fefe80ed8db2e99dae17d303523dc94b7aef | ✅ Matching
+[2026-04-02T11:08:55Z] Branch 'RC/ver25.50': ADO Commits=4100 | GitHub Commits=200 | ❌ Not Matching
+[2026-04-02T11:08:55Z] Branch 'RC/ver25.50': ADO SHA=938503428993bb85013df4dffec1939a49de4072 | GitHub SHA=938503428993bb85013df4dffec1939a49de4072 | ✅ Matching
+[2026-04-02T11:09:07Z] Branch 'RC/ver25.51': ADO Commits=4110 | GitHub Commits=900 | ❌ Not Matching
+[2026-04-02T11:09:07Z] Branch 'RC/ver25.51': ADO SHA=e3770cf59768cfeb9aed4a291e78bc3c754287d4 | GitHub SHA=e3770cf59768cfeb9aed4a291e78bc3c754287d4 | ✅ Matching
+[2026-04-02T11:09:18Z] Branch 'RC/ver25.52': ADO Commits=4136 | GitHub Commits=600 | ❌ Not Matching
+[2026-04-02T11:09:18Z] Branch 'RC/ver25.52': ADO SHA=aec34beffde48c3452e2c70225578812a22d9a6a | GitHub SHA=aec34beffde48c3452e2c70225578812a22d9a6a | ✅ Matching
+[2026-04-02T11:09:28Z] Branch 'RC/ver25.53': ADO Commits=4152 | GitHub Commits=400 | ❌ Not Matching
+[2026-04-02T11:09:28Z] Branch 'RC/ver25.53': ADO SHA=984e5d7090856ca2a836d569e5565a6d49d74388 | GitHub SHA=984e5d7090856ca2a836d569e5565a6d49d74388 | ✅ Matching
+[2026-04-02T11:09:40Z] Branch 'RC/ver25.54': ADO Commits=4185 | GitHub Commits=200 | ❌ Not Matching
+[2026-04-02T11:09:40Z] Branch 'RC/ver25.54': ADO SHA=dd223b3d110819cfadaf260ef1fbd0e368b50ada | GitHub SHA=dd223b3d110819cfadaf260ef1fbd0e368b50ada | ✅ Matching
+[2026-04-02T11:09:47Z] Branch 'RC/ver25.55': ADO Commits=4215 | GitHub Commits=100 | ❌ Not Matching
+[2026-04-02T11:09:47Z] Branch 'RC/ver25.55': ADO SHA=cbf54a90b64cff8f98cdde53bc68bc8fc6f55cc2 | GitHub SHA=cbf54a90b64cff8f98cdde53bc68bc8fc6f55cc2 | ✅ Matching
+[2026-04-02T11:09:51Z] Branch 'RC/ver25.56': ADO Commits=4243 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:09:51Z] Branch 'RC/ver25.56': ADO SHA=4fd700b7aad96166af97d38c40217c73da0b16c0 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:09:55Z] Branch 'RC/ver25.57': ADO Commits=4253 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:09:55Z] Branch 'RC/ver25.57': ADO SHA=8988dd2f08bbc98459394623bd1dcbdb6e9c5e28 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:10:02Z] Branch 'RC/ver25.58': ADO Commits=4277 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:10:02Z] Branch 'RC/ver25.58': ADO SHA=cd2a1a3de5d9bb99372fe87e49b36fcd84d64827 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:10:21Z] Branch 'RC/ver25.59': ADO Commits=4292 | GitHub Commits=200 | ❌ Not Matching
+[2026-04-02T11:10:21Z] Branch 'RC/ver25.59': ADO SHA=4b9ae55ba428c9c7a4b06f0a6e10a793c9dd89a9 | GitHub SHA=4b9ae55ba428c9c7a4b06f0a6e10a793c9dd89a9 | ✅ Matching
+[2026-04-02T11:10:36Z] Branch 'RC/ver25.60-t71495-migration-to-ng18': ADO Commits=4340 | GitHub Commits=100 | ❌ Not Matching
+[2026-04-02T11:10:36Z] Branch 'RC/ver25.60-t71495-migration-to-ng18': ADO SHA=5a7f462c0ca8983dc3c807c255e8dd189b3d4453 | GitHub SHA=5a7f462c0ca8983dc3c807c255e8dd189b3d4453 | ✅ Matching
+[2026-04-02T11:10:45Z] Branch 'RC/ver25.60': ADO Commits=4337 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:10:45Z] Branch 'RC/ver25.60': ADO SHA=ab729ed0ec309576fe9fdb9b44fb9cdfceea567d | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:10:57Z] Branch 'RC/ver25.61': ADO Commits=4353 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:10:57Z] Branch 'RC/ver25.61': ADO SHA=e234e42493fda9dc657f2b17166a1a9f08ff6361 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:01Z] Branch 'RC/ver25.62': ADO Commits=4368 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:01Z] Branch 'RC/ver25.62': ADO SHA=6d8c3684d31ab1ab59ef76dc50107ed21390a35c | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:06Z] Branch 'RC/ver25.63': ADO Commits=4397 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:06Z] Branch 'RC/ver25.63': ADO SHA=6703295c0aec3815d077dba0b57ca69a71f1e41b | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:20Z] Branch 'RC/ver25.64': ADO Commits=4418 | GitHub Commits=100 | ❌ Not Matching
+[2026-04-02T11:11:20Z] Branch 'RC/ver25.64': ADO SHA=b5efb77605f0946e9a43754ae97b86ecaaa789da | GitHub SHA=b5efb77605f0946e9a43754ae97b86ecaaa789da | ✅ Matching
+[2026-04-02T11:11:24Z] Branch 'RC/ver25.65': ADO Commits=4476 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:24Z] Branch 'RC/ver25.65': ADO SHA=5403c8b463487305478d788b0b245ef344e579db | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:28Z] Branch 'RC/ver25.66': ADO Commits=4501 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:28Z] Branch 'RC/ver25.66': ADO SHA=362aeed70a2a60e121d386cbf70e61215a15b574 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:34Z] Branch 'RC/ver26.01bck': ADO Commits=4519 | GitHub Commits=100 | ❌ Not Matching
+[2026-04-02T11:11:34Z] Branch 'RC/ver26.01bck': ADO SHA=a4ae6fca863418e5c0fac0ef46a44ec7b54a4fd7 | GitHub SHA=a4ae6fca863418e5c0fac0ef46a44ec7b54a4fd7 | ✅ Matching
+[2026-04-02T11:11:39Z] Branch 'RC/ver26.01': ADO Commits=4507 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:39Z] Branch 'RC/ver26.01': ADO SHA=f6146128bc0b69242f468569e8ba20b16ce08464 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:42Z] Branch 'RC/ver26.02': ADO Commits=4519 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:42Z] Branch 'RC/ver26.02': ADO SHA=a4ae6fca863418e5c0fac0ef46a44ec7b54a4fd7 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:49Z] Branch 'RC/ver26.03': ADO Commits=4549 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:49Z] Branch 'RC/ver26.03': ADO SHA=45d25c4c69b406153c6e8dbab64a9dc631884320 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:52Z] Branch 'RC/ver26.04': ADO Commits=4556 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:52Z] Branch 'RC/ver26.04': ADO SHA=dd7f84c6b0c6189bbae5494c0b81dadde6304c40 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:11:56Z] Branch 'RC/ver26.05': ADO Commits=4589 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:11:56Z] Branch 'RC/ver26.05': ADO SHA=4eced895f2869285b9f42e3ec1831cc83f641b95 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:00Z] Branch 'US53007_3': ADO Commits=4441 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:00Z] Branch 'US53007_3': ADO SHA=69f2cb9a3ce5b47e89cd419f7ba4edb4d3990787 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:05Z] Branch 'US69693': ADO Commits=4363 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:05Z] Branch 'US69693': ADO SHA=aa523881bc6e6c5d3f00b9d370f2934cdc5f234b | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:09Z] Branch 'US74717': ADO Commits=4528 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:09Z] Branch 'US74717': ADO SHA=36838d6c7724dd59cfae9bbf5e3a9687cfd60cca | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:14Z] Branch 'US-20887-HP-GROUP-context-panels': ADO Commits=1638 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:14Z] Branch 'US-20887-HP-GROUP-context-panels': ADO SHA=e499fb45c58dd02ecf4b6e49d5776ddbde05ee67 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:21Z] Branch 'US-25509': ADO Commits=2935 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:21Z] Branch 'US-25509': ADO SHA=68e36f868893d87a8566872149214a2abc40f9b0 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:24Z] Branch 'US-31168': ADO Commits=3092 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:24Z] Branch 'US-31168': ADO SHA=a5349a13d21f282f71ef37cae98fc2f05561b4e9 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:28Z] Branch 'US-32989': ADO Commits=3111 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:28Z] Branch 'US-32989': ADO SHA=4c01882738a67c4d96f7ef1e00f77890497a7df9 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:32Z] Branch 'User-Story-33591--Http-requests-adjustment-for-GROUP-charts-(main-view)': ADO Commits=3243 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:32Z] Branch 'User-Story-33591--Http-requests-adjustment-for-GROUP-charts-(main-view)': ADO SHA=f218aa69e5a93fe5e1847d6668724950b48d7fd5 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:35Z] Branch 'b21150-datapicker-todos': ADO Commits=1683 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:35Z] Branch 'b21150-datapicker-todos': ADO SHA=6387d6f23dd4a890a2b709deb63bd4b991c7fdc5 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:39Z] Branch 'b51845-export-server-pdf-report': ADO Commits=4621 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:39Z] Branch 'b51845-export-server-pdf-report': ADO SHA=4780e0fe04fbcc00d2ec1a2f0c9c19e51ef4663e | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:45Z] Branch 'branch-from-uat-2023-05-04': ADO Commits=2074 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:45Z] Branch 'branch-from-uat-2023-05-04': ADO SHA=b25eabbc15a73f78177fb6225ce92676d08016b9 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:51Z] Branch 'bugfix-vessellocation': ADO Commits=2635 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:51Z] Branch 'bugfix-vessellocation': ADO SHA=dee48e89a3c18e2e073409ee3da03dd13bf96287 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:12:57Z] Branch 'd83953d3-revert-from-master': ADO Commits=868 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:12:57Z] Branch 'd83953d3-revert-from-master': ADO SHA=95fdc3886ca440cb39e33a344d3b635ec42fb3df | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:01Z] Branch 'dependabot/npm/dev/oversea/Dependabot-Check-45490176b2': ADO Commits=4106 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:01Z] Branch 'dependabot/npm/dev/oversea/Dependabot-Check-45490176b2': ADO SHA=2bca49f80aa0adf8a08fc17a8a08226f0485c522 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:05Z] Branch 'dev': ADO Commits=4626 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:05Z] Branch 'dev': ADO SHA=af8f54cf714cb407afcdc55c9469194fb9798938 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:08Z] Branch 'dev-multiengine': ADO Commits=2799 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:08Z] Branch 'dev-multiengine': ADO SHA=3f32f86efea6cf9d240c4ba435155511b1483af2 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:19Z] Branch 'feature/U12020/T12028-TodosShowedForVessel': ADO Commits=534 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:19Z] Branch 'feature/U12020/T12028-TodosShowedForVessel': ADO SHA=c4dab2b596564b794464f97d04b04c2e7eda7728 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:23Z] Branch 'feature/U31126/T34535-FleetByTimeEndpointUpdate': ADO Commits=3210 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:23Z] Branch 'feature/U31126/T34535-FleetByTimeEndpointUpdate': ADO SHA=8bef255853f49b2e97a34f1f22840ce541e5c7a5 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:27Z] Branch 'feature/U42789/t51310-ship-icon-styling': ADO Commits=3723 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:27Z] Branch 'feature/U42789/t51310-ship-icon-styling': ADO SHA=05fb58604c4b283466c30598ee5eff6f2af15f02 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:31Z] Branch 'feature/US30016-enable-sonarqube18': ADO Commits=3689 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:31Z] Branch 'feature/US30016-enable-sonarqube18': ADO SHA=356201845058462ae7007246868e5a671e3b93ab | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:37Z] Branch 'feature/US43837/t45757-occ-piplines': ADO Commits=3660 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:37Z] Branch 'feature/US43837/t45757-occ-piplines': ADO SHA=5cf4a84862b0441aabfc7534cc01db44755dc831 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:40Z] Branch 'feature/US54369-VesselDetailsToUat': ADO Commits=3970 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:40Z] Branch 'feature/US54369-VesselDetailsToUat': ADO SHA=05f7bf054bb92391e06cd31d40266dce42b0a98d | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:43Z] Branch 'feature/azure-pipelines': ADO Commits=221 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:43Z] Branch 'feature/azure-pipelines': ADO SHA=6727412a19dbe0175135ab88f7a25c28735be7c7 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:46Z] Branch 'feature/containerbuild': ADO Commits=3991 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:46Z] Branch 'feature/containerbuild': ADO SHA=e95df3c01103104e269f72fb30f7b5646b77353d | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:13:55Z] Branch 'feature/docker-for-dev': ADO Commits=440 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:13:55Z] Branch 'feature/docker-for-dev': ADO SHA=14c9746f3b1e1e8902f4c1cf7ebdd728e71a87c0 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:01Z] Branch 'feature/downgrade-nodejs-chartsapi': ADO Commits=2693 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:01Z] Branch 'feature/downgrade-nodejs-chartsapi': ADO SHA=83e6920c8d6beeb8f3f907099103f4ffeab6d285 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:04Z] Branch 'feature/updateresources': ADO Commits=2665 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:04Z] Branch 'feature/updateresources': ADO SHA=9269486c1ac92794537ef02fffe0ce5cfdd4931f | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:08Z] Branch 'feature/23.1env': ADO Commits=2710 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:08Z] Branch 'feature/23.1env': ADO SHA=bccab6a23478b6e30c2637c86faf70a45fb1263b | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:12Z] Branch 'fix/B16363': ADO Commits=771 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:12Z] Branch 'fix/B16363': ADO SHA=2639c3983add995c966ee20cbe3c7f2c7218e76b | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:16Z] Branch 'fix/B28377-saveApproveButtonMElogsFSC': ADO Commits=2735 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:16Z] Branch 'fix/B28377-saveApproveButtonMElogsFSC': ADO SHA=9e17cd03a47ceb40cf9b870d48a876b4d82ada26 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:29Z] Branch 'fix/B28862-departure': ADO Commits=2970 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:29Z] Branch 'fix/B28862-departure': ADO SHA=7e840f56df9c2f25d614078ce3e0b6e1db7e8f5f | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:32Z] Branch 'fix/B29130-TodoFilterVesselSortResetAfterRefresh': ADO Commits=2845 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:32Z] Branch 'fix/B29130-TodoFilterVesselSortResetAfterRefresh': ADO SHA=b1ffbc17ffb06e85ae76f748406e163ffc2fdba5 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:37Z] Branch 'grafanaTest': ADO Commits=4570 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:37Z] Branch 'grafanaTest': ADO SHA=ea105f0bfb38af2550674edfed2e77abdd602b04 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:40Z] Branch 'hotfix/BUG11217-ticketing-wf-adjustments': ADO Commits=382 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:40Z] Branch 'hotfix/BUG11217-ticketing-wf-adjustments': ADO SHA=dd35813440492a8704f525093546ebec2feb8881 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:44Z] Branch 'hotfix/US27982/t30016-enable-sq': ADO Commits=3524 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:44Z] Branch 'hotfix/US27982/t30016-enable-sq': ADO SHA=5422a4a015cf4f447b72bf8b2aebaf27ce862970 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:48Z] Branch 'master': ADO Commits=868 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:48Z] Branch 'master': ADO SHA=35cea64350960720e22801b362fdea37b7e938b7 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:51Z] Branch 'parttypesfix': ADO Commits=2284 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:51Z] Branch 'parttypesfix': ADO SHA=a5cc472fe4dcd2f47709a212be0bf05559d37e09 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:14:58Z] Branch 'release1.0': ADO Commits=2735 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:14:58Z] Branch 'release1.0': ADO SHA=1edea5e39ce8a7f21c593dd46be419b0a79549bc | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:15:10Z] Branch 'release09': ADO Commits=1964 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:15:10Z] Branch 'release09': ADO SHA=0271e30d3131bc10f71ef02299ab0455c19d552f | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:15:19Z] Branch 'release24.1': ADO Commits=3368 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:15:19Z] Branch 'release24.1': ADO SHA=738eee77654198f323024e11302d335a888787f7 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:15:22Z] Branch 't28229-separate-endoint-for-vessels': ADO Commits=2675 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:15:22Z] Branch 't28229-separate-endoint-for-vessels': ADO SHA=0da14bd2af8322d48075e0426c48000014213e90 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:15:29Z] Branch 'test-chartApi': ADO Commits=3981 | GitHub Commits=0 | ❌ Not Matching
+[2026-04-02T11:15:29Z] Branch 'test-chartApi': ADO SHA=f3265f6ba5f7fa4c91fd49e3a4c632849f1c6134 | GitHub SHA= | ❌ Not Matching
+[2026-04-02T11:15:29Z] Validation complete for OverseaWebApps
+[2026-04-02T11:15:29Z] ❌ Validation failed: OverseaWebApps
+[2026-04-02T11:15:29Z] All validations from CSV completed
